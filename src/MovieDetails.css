@@ -1,0 +1,44 @@
+.movie-details {
+    text-align: center;
+    padding: 30px;
+    color: white;
+    background: #1c1c1c;
+    min-height: 100vh;
+  }
+  
+  .movie-details img {
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 15px;
+  }
+  
+  .movie-details label {
+    display: block;
+    margin: 15px;
+    font-size: 18px;
+  }
+  
+  .movie-details input,
+  .movie-details select {
+    padding: 10px;
+    font-size: 16px;
+    margin-left: 10px;
+    border-radius: 5px;
+    border: none;
+  }
+  
+  .movie-details button {
+    background: #f4c542;
+    color: #1c1c1c;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px;
+  }
+  
+  .movie-details button:hover {
+    background: #ffc107;
+  }
+  

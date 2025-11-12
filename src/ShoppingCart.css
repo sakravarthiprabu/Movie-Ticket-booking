@@ -1,0 +1,49 @@
+.shopping-cart-container {
+    background: linear-gradient(to top left, #f1e3e1, #c9a9a0); /* Warm beige to soft rose gradient */
+    padding: 10px; /* Slightly reduced padding */
+    width: 70%;  /* Further decreased width */
+    max-width:200px;
+    margin: 30px auto;
+    border-radius: 12px; /* Slightly smaller border radius */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); /* Reduced shadow size */
+    font-family: 'Segoe UI', sans-serif;
+    backdrop-filter: blur(6px); /* Slight blur effect */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Lighter border */
+    transition: all 0.3s ease;
+}
+
+
+/* Hover effect with a smooth scaling and shadow change */
+.shopping-cart-container:hover {
+    transform: scale(1.02); /* Smaller scaling on hover */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.back-to-home {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #ff8a00, #e52e71);
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 22px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 15px rgba(229, 46, 113, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .back-to-home:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 20px rgba(229, 46, 113, 0.4);
+  }
+  
+  .back-to-home:active {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 12px rgba(229, 46, 113, 0.2);
+  }
+  

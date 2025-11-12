@@ -1,0 +1,95 @@
+/* Confirmation.css - Trendy Updated */
+
+.confirmation-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(145deg, #0f172a, #1e293b);
+  border-radius: 20px;
+  color: #f8fafc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+}
+
+.confirmed-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #22c55e;
+  margin-bottom: 40px;
+}
+
+.poster-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.movie-confirm-poster {
+  width: 200px;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
+}
+
+.confirmation-card {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 20px 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease;
+}
+
+.confirmation-card:hover {
+  transform: translateY(-5px);
+}
+.card-title{
+  color:   linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.confirmation-card h4 {
+  margin-bottom: 15px;
+  color: #38bdf8;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 5px;
+  font-size: 1.2rem;
+}
+
+.confirmation-card p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #e2e8f0;
+}
+
+.confirmation-card strong {
+  color: #f59e0b;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.back-button,
+.ticket-button {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #f8fafc;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover,
+.ticket-button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 10px #3b82f6;
+}

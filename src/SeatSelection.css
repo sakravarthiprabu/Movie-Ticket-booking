@@ -1,0 +1,202 @@
+/* 🌌 Seat Selection Container */
+.seat-selection-container {
+  padding: 2rem;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+  font-family: "Arial", sans-serif;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* ✅ Center horizontally */
+  justify-content: center; /* ✅ Center vertically if needed */
+}
+.couple-section .seat {
+  width: 80px;
+}
+
+.canteen-button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: linear-gradient(45deg, #f76b1c, #fad961);
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.canteen-button:hover {
+  background: linear-gradient(45deg, #f9a825, #fbc02d);
+}
+
+
+/* 📦 Main Wrapper (for consistent width) */
+.seat-selection-container > * {
+  max-width: 900px;
+  width: 100%;
+}
+
+/* 🎞 Booking Summary Card */
+.booking-summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1rem;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 255, 255, 0.08);
+}
+
+/* 🎬 Movie Poster */
+.poster-preview {
+  width: 140px;
+  height: auto; /* ✅ Let it scale naturally */
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.1);
+}
+
+/* Movie Info Next to Poster */
+.booking-summary > div {
+  flex: 1;
+}
+
+/* 🗂 Legend */
+.legend {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center; /* ✅ Center the legend items */
+}
+
+/* 🎟 Legend Colors */
+.legend-box {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  display: inline-block;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.1);
+}
+
+.legend-box.regular {
+  background-color: #3498db;
+}
+.legend-box.couple {
+  background-color: #ff69b4;
+}
+.legend-box.selected {
+  background-color: #f4c542;
+}
+.legend-box.booked {
+  background-color: #e74c3c;
+}
+
+/* 📢 Section Title */
+.section-title {
+  font-size: 1.5rem;
+  margin: 2rem 0 1rem;
+  font-weight: bold;
+  color: #f4c542;
+  border-left: 4px solid #f4c542;
+  padding-left: 0.5rem;
+  text-align: center;
+}
+
+/* 🪑 Seating Layout */
+.seating-wrapper {
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* ✅ Center the whole seating block */
+}
+
+.seating-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* 🧍 Seat Rows */
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center; /* ✅ Center each row horizontally */
+}
+
+.row-label {
+  width: 20px;
+  font-weight: bold;
+  color: #ccc;
+}
+
+/* 🪑 Individual Seats */
+.seat {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 34px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 0 4px rgba(255, 255, 255, 0.05);
+}
+
+.seat:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.2);
+}
+
+.seat.regular {
+  background-color: #3498db;
+  color: white;
+}
+
+.seat.couple {
+  background-color: #ff69b4;
+  color: white;
+}
+
+.seat.selected {
+  background-color: #f4c542;
+  color: #000;
+}
+
+.seat.booked {
+  background-color: #e74c3c;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* 🎟️ Confirm Button */
+.confirm-button {
+  margin-top: 2rem;
+  padding: 0.8rem 2rem;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #f4c542;
+  color: black;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.confirm-button:hover {
+  background: #ffc107;
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.confirm-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+  

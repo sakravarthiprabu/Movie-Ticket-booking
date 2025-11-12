@@ -1,0 +1,82 @@
+/* 🌟 Full Page Styling */
+.payment-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e1e2f, #2a2a50);
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* 💳 Payment Card with Glass Effect */
+  .payment-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 380px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+  
+  /* 🏷 Title */
+  .payment-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: white;
+  }
+  
+  /* 💳 Card Number Input */
+  .card-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+  
+  .card-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+  }
+  
+  .card-input:focus {
+    border-color: #ff9800;
+    box-shadow: 0 0 5px rgba(255, 152, 0, 0.8);
+  }
+  
+  /* 🚀 Payment Button */
+  .payment-button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0px 4px 8px rgba(255, 87, 34, 0.4);
+  }
+  
+  /* 🖱 Hover Effect */
+  .payment-button:hover {
+    background: linear-gradient(135deg, #ff6d00, #d84315);
+    transform: scale(1.05);
+    box-shadow: 0px 6px 12px rgba(255, 87, 34, 0.6);
+  }
+  
+  /* 📱 Responsive Design */
+  @media (max-width: 600px) {
+    .payment-card {
+      width: 90%;
+    }
+  }
+  

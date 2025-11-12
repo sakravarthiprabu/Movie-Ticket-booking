@@ -1,0 +1,81 @@
+/* 🖥️ Full Page Background - Subtle Gradient */
+.gpay-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🧊 Minimal Card */
+.gpay-card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  width: 400px;
+  border: 1px solid #e5e7eb;
+  animation: fadeIn 0.8s ease;
+  transition: all 0.3s ease;
+}
+
+/* 🏷️ Simple, Strong Title */
+.gpay-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+/* 💵 Soft Amount Display */
+.gpay-amount {
+  font-size: 20px;
+  color: #4b5563;
+  margin-bottom: 24px;
+}
+
+.gpay-amount span {
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* 🔘 Clean Button */
+.gpay-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* 🔁 Hover Effect */
+.gpay-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .gpay-card {
+    width: 90%;
+    padding: 24px;
+  }
+}
+
+/* 🎬 Smooth Fade-in */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

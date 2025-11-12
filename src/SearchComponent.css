@@ -1,0 +1,57 @@
+/* Neumorphic Header */
+.search-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #e0e0e0;
+  padding: 50px 20px;
+  border-radius: 30px;
+  box-shadow:
+    inset 4px 4px 8px rgba(0,0,0,0.1),
+    inset -4px -4px 8px rgba(255,255,255,0.7),
+    4px 4px 12px rgba(0,0,0,0.1);
+}
+
+.app-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.search-bar-container {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+}
+
+.search-bar-container::before {
+  content: '🔍';
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: #888;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 20px 14px 46px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  background: #e0e0e0;
+  color: #333;
+  box-shadow:
+    inset 4px 4px 6px rgba(0,0,0,0.1),
+    inset -4px -4px 6px rgba(255,255,255,0.7);
+  transition: box-shadow 0.3s;
+}
+
+.search-input:focus {
+  box-shadow:
+    inset 2px 2px 4px rgba(0,0,0,0.1),
+    inset -2px -2px 4px rgba(255,255,255,0.7);
+  outline: none;
+}

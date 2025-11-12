@@ -1,0 +1,85 @@
+.product-list-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.skip-button {
+  width: 100%;
+  padding: 12px 0;
+  background-color: #e63946;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.skip-button:hover {
+  background-color: #c92a2a;
+}
+
+.open-canteen-button {
+  width: 100%;
+  padding: 12px 0;
+  background-color: #2a9d8f;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.open-canteen-button:hover {
+  background-color: #21867a;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.add-to-cart-button {
+  margin-top: 10px;
+  background-color: #264653;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-to-cart-button:hover {
+  background-color: #1e3d47;
+}
+
+.no-results {
+  text-align: center;
+  color: #e76f51;
+  font-weight: bold;
+  font-size: 1.2rem;
+}

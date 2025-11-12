@@ -1,0 +1,105 @@
+/* Container */
+.register-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #141e30, #243b55); /* Deep blue background */
+  font-family: "Segoe UI", sans-serif;
+  padding: 20px;
+}
+
+/* Card */
+.register-card {
+  background-color: #1f2937; /* Dark grey */
+  border-radius: 16px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  animation: fadeInUp 0.5s ease-in-out;
+  color: #f3f4f6; /* Light grey text */
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Title */
+.register-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #e5e7eb;
+  font-weight: 600;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #d1d5db;
+}
+
+.form-group input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  font-size: 1rem;
+  background-color: #111827;
+  color: #f9fafb;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+.form-group input:focus {
+  border-color: #3b82f6;
+  background-color: #1f2937;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+/* Error Text */
+.error {
+  color: #f87171;
+  margin-top: -10px;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* Register Button */
+.register-button {
+  background: linear-gradient(to right, #3b82f6, #2563eb); /* Blue gradient */
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.register-button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(59, 130, 246, 0.4);
+}

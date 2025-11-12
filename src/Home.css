@@ -1,0 +1,68 @@
+/* 🌇 Full-screen container */
+.home-container {
+  height: 100vh;
+  width: 100%; /* ✅ Removed fixed 1400px */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(to right, #141e30, #243b55); /* Modern dark blue gradient */
+  color: white;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden; /* ✅ Prevent unwanted scroll */
+  padding: 20px; /* ✅ Ensures padding on small screens */
+  box-sizing: border-box;
+}
+
+/* 🎬 Content Box */
+.home-content {
+  max-width: 600px;
+}
+
+/* 📝 Heading */
+.home-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+/* 📄 Subtext */
+.home-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* 🎟️ Button */
+button {
+  background: #ffc107;
+  color: black;
+  padding: 12px 24px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+  background: #ffc107;
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* 📱 Responsive Typography */
+@media (max-width: 600px) {
+  .home-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .home-content p {
+    font-size: 1rem;
+  }
+
+  .enter-button {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,252 @@
+/* 🌠 Global Theater Page Style */
+.theater-list {
+  min-height: 100vh;
+  padding: 60px 30px;
+  background: linear-gradient(to right, #141e30, #243b55); /* Match home */
+  color: white;
+  font-family: 'Arial', sans-serif; /* Match home */
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* 🎬 Movie Title Heading */
+.heading {
+  font-size: 3rem; /* Match .home-content h1 */
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #f4c542; /* Same as home button */
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.15);
+  letter-spacing: 2px;
+}
+
+/* 📽 Layout Container */
+.movie-theater-row {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* 🎞 Movie Card */
+.movie-details {
+  flex: 1;
+  min-width: 320px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  padding: 30px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgba(0, 255, 255, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.movie-details:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 50px rgba(0, 255, 255, 0.2);
+}
+
+.movie-details img {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 20px;
+}
+
+.details h3 {
+  font-size: 24px;
+  color: #ffb74d;
+  margin-bottom: 8px;
+}
+
+.details p {
+  font-size: 18px;
+  color: #dddddd;
+}
+
+/* 🏢 Theater Card Section */
+.theater-container {
+  flex: 2;
+  min-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* 🎟️ Each Theater Card */
+.theater-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 25px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 28px rgba(0, 255, 255, 0.07);
+  transition: transform 0.3s ease;
+}
+
+.theater-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 40px rgba(255, 255, 255, 0.2);
+}
+
+.theater-card h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffd600;
+  margin-bottom: 10px;
+}
+
+.theater-card p {
+  font-size: 15px;
+  color: #e0e0e0;
+  margin-bottom: 5px;
+}
+
+/* 📅 Date Picker */
+.custom-date-input {
+  padding: 10px 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #232526, #414345);
+  border: none;
+  color: white;
+  font-weight: bold;
+  margin: 12px 0;
+  box-shadow: 0 0 8px rgba(138, 43, 226, 0.4);
+  width: 100%;
+  max-width: 250px;
+}
+
+.custom-date-input:hover {
+  transform: scale(1.02);
+}
+
+.custom-date-input::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+/* 🕒 Showtime Buttons */
+.showtimes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.time-btn {
+  background: #f4c542;
+  color: black;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.time-btn:hover {
+  background: #ffc107;
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.time-btn.selected {
+  background: linear-gradient(135deg, #b0b0b0, #ffffff);
+
+
+  color: #111;
+  transform: scale(1.12);
+}
+
+/* ✅ Book Button */
+.book-ticket-btn {
+  margin-top: 15px;
+  background: #f4c542;
+  color: black;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.book-ticket-btn:hover {
+  background: #ffc107;
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* ❌ No Movie Fallback */
+.no-movie-message {
+  font-size: 22px;
+  text-align: center;
+  margin-top: 60px;
+  background: linear-gradient(45deg, #ee0979, #ff6a00);
+  padding: 16px;
+  color: #fff;
+  border-radius: 14px;
+  cursor: pointer;
+  animation: pulse 2s infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
+  }
+  to {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.5);
+  }
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 900px) {
+  .movie-theater-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .movie-details,
+  .theater-container {
+    width: 100%;
+  }
+
+  .theater-card {
+    padding: 20px;
+  }
+
+  .custom-date-input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .heading {
+    font-size: 2.2rem;
+  }
+
+  .details h3 {
+    font-size: 20px;
+  }
+
+  .details p {
+    font-size: 16px;
+  }
+
+  .book-ticket-btn,
+  .time-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}

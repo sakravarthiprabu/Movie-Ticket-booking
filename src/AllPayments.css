@@ -1,0 +1,109 @@
+
+
+/* 🌟 General Styles */
+.gpay-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 💳 Payment Card with Glassmorphism */
+.gpay-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 360px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* 🏷 Title */
+.gpay-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: white;
+}
+
+/* 💰 Payment Options */
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* 🔘 Payment Buttons */
+.payment-button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 12px;
+  width: 100%;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+/* 🖱 Hover Effect */
+.payment-button:hover {
+  border-color: #ff9800;
+  background: rgba(255, 152, 0, 0.3);
+}
+
+/* ✅ Selected Payment Button */
+.payment-button.selected {
+  border-color: #ff9800;
+  background: #ff9800;
+  color: white;
+}
+
+/* 🏦 Payment App Logos */
+.app-logo {
+  width: 40px;
+  height: 40px;
+  margin-right: 12px;
+}
+
+/* 🚀 Confirm Payment Button */
+.gpay-button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0px 4px 8px rgba(255, 87, 34, 0.4);
+}
+
+/* 🖱 Hover Effect */
+.gpay-button:hover {
+  background: linear-gradient(135deg, #ff6d00, #d84315);
+  transform: scale(1.05);
+  box-shadow: 0px 6px 12px rgba(255, 87, 34, 0.6);
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 600px) {
+  .gpay-card {
+    width: 90%;
+  }
+  .gpay-button {
+    width: 100%;
+  }
+}
